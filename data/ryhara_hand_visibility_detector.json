@@ -1,7 +1,7 @@
 {
   "repo": "ryhara/hand_visibility_detector",
-  "updated": "2026-12-08T07:02:20Z",
-  "stars": 122,
+  "updated": "2026-12-09T05:27:03Z",
+  "stars": 123,
   "daily_cumulative": [
     [
       "2026-06-13",
@@ -170,6 +170,10 @@
     [
       "2026-12-07",
       122
+    ],
+    [
+      "2026-12-09",
+      123
     ]
   ]
 }
